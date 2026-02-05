@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitApiOnline", "RevitApiOnline.csproj", "{58ABAE3B-EA5C-4ABB-957D-7B18BC2DD33C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58ABAE3B-EA5C-4ABB-957D-7B18BC2DD33C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58ABAE3B-EA5C-4ABB-957D-7B18BC2DD33C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58ABAE3B-EA5C-4ABB-957D-7B18BC2DD33C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58ABAE3B-EA5C-4ABB-957D-7B18BC2DD33C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21C8CC6D-F57E-4AD2-A791-0F8B4A532806}
+	EndGlobalSection
+EndGlobal

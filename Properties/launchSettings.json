@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "RevitApiOnline": {
+      "commandName": "Project"
+    },
+    "RunRevit2025": {
+      "commandName": "Executable",
+      "executablePath": "D:\\003. App\\Revit 2025\\Revit.exe"
+    }
+  }
+}

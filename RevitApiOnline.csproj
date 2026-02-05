@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0-windows7.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>disable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<UseWPF>true</UseWPF>
+		<PlatformTarget>x64</PlatformTarget>
+		<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+		<ImplicitUsings>disable</ImplicitUsings>
+	</PropertyGroup>
+
+	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+	  <Exec Command="if exist &quot;$(AppData)\Autodesk\REVIT\Addins\2025&quot; copy &quot;$(ProjectDir)*.addin&quot; &quot;$(AppData)\Autodesk\REVIT\Addins\2025&quot;&#xA;&#xD;&#xA;if exist &quot;$(AppData)\Autodesk\REVIT\Addins\2025\ApiOnline&quot; copy &quot;$(ProjectDir)$(OutputPath)*.dll&quot; &quot;$(AppData)\Autodesk\REVIT\Addins\2025\ApiOnline&quot;&#xA; " />
+	</Target>
+
+	<ItemGroup>
+	  <Reference Include="AdWindows">
+	    <HintPath>D:\003. App\Revit 2025\AdWindows.dll</HintPath>
+	  </Reference>
+	  <Reference Include="RevitAPI">
+	    <HintPath>D:\003. App\Revit 2025\RevitAPI.dll</HintPath>
+	  </Reference>
+	  <Reference Include="RevitAPIUI">
+	    <HintPath>D:\003. App\Revit 2025\RevitAPIUI.dll</HintPath>
+	  </Reference>
+	  <Reference Include="UIFramework">
+	    <HintPath>D:\003. App\Revit 2025\UIFramework.dll</HintPath>
+	  </Reference>
+	</ItemGroup>
+</Project>
